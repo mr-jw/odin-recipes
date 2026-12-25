@@ -1,0 +1,1 @@
+A small project created to practice HTML. Knowledge demonstrated:

@@ -1,0 +1,14 @@
+
+/* chaining selectors*/
+.subsection.header{
+    color: red;
+}
+
+.subsection#preview{
+    color: green;
+}
+
+/* descendent combinator */
+.ancestor.contents {
+    color: green;
+}

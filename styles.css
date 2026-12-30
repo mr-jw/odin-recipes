@@ -1,4 +1,19 @@
 
+.read,
+.unread {
+    background-color: white;
+}
+
+/*
+.read {
+    background-color: white;
+}
+
+.unread {
+    background-color: white;
+}
+*/
+
 /* chaining selectors*/
 .subsection.header{
     color: red;
